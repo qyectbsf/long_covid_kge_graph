@@ -1,0 +1,25 @@
+* tasks
+** Replace in the description box:
+*** DONE Entity Match Details: Patient Similarity Details
+CLOSED: [2026-04-23 Do 14:46]
+*** DONE Overall match score: Similarity to the input patient
+CLOSED: [2026-04-23 Do 14:47]
+*** DONE Replace the node name: Patient by Input patient
+CLOSED: [2026-04-23 Do 15:25]
+*** DONE The highlighting thing is missing. (You were going to use a circle to highlight the similarity score)
+CLOSED: [2026-04-23 Do 15:13]
+*** DONE Instead of naming the nodes 1, 2, 3, k (representing the rank). we name them, Patient 1, Patient 2, Patient 3,...
+CLOSED: [2026-04-23 Do 15:03]
+*** DONE Why is there a line separating Gender, Age category, Visit type from the rest of the properties (Input patient box)? Better to remove the line.
+CLOSED: [2026-04-23 Do 15:05]
+*** DONE handel empty json
+CLOSED: [2026-04-23 Do 16:11]
+*** DONE highlight first node
+CLOSED: [2026-04-23 Do 15:42]
+*** DONE increase node size of input
+CLOSED: [2026-04-23 Do 15:42]
+*** DONE halo in blue
+CLOSED: [2026-04-23 Do 18:29]
+*** TODO images for patients
+*** DONE move clickable to edge from node
+CLOSED: [2026-04-23 Do 18:29]
